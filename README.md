@@ -72,7 +72,6 @@ Student_Performance_Mining/
     └── analysis.ipynb
 ```
 
-*Your repository may contain additional scripts or model files; update this structure to match the actual files.*
 
 ## ⚙️ Run Locally
 
