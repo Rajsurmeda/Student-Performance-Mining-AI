@@ -1,1 +1,6 @@
-pandas\nnumpy\nmatplotlib\nseaborn\nscikit-learn\nstreamlit\njupyter\n
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
